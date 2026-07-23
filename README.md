@@ -494,6 +494,47 @@ The complete limitations are documented in:
 documentation/limitations.md
 ```
 
+## Operational Considerations
+
+The following considerations are based on observed trip patterns and should
+not be interpreted as definitive operational or profitability conclusions.
+
+### 1. Review coverage around weekday and weekend peak hours
+
+Weekday demand peaked at 6 PM, while weekend demand peaked earlier at 3 PM.
+Vehicle positioning and dispatch coverage could therefore be reviewed around
+5–7 PM on weekdays and 2–4 PM on weekends.
+
+This recommendation is limited by the absence of taxi-supply and
+driver-availability data.
+
+### 2. Monitor high-volume Manhattan pickup zones
+
+Upper East Side South recorded the highest pickup volume, followed by Upper
+East Side North. These zones may warrant closer monitoring of service coverage
+and vehicle positioning, particularly during peak periods.
+
+High trip volume alone does not demonstrate insufficient vehicle supply.
+
+### 3. Evaluate airport operations separately
+
+JFK Airport recorded the highest total transaction value among pickup zones.
+Airport trips may therefore require separate analysis of queue time, tolls,
+empty return trips, and vehicle availability.
+
+Total recorded amount should not be interpreted as profit because operating
+costs and unoccupied time are unavailable.
+
+### 4. Review high-frequency Manhattan routes
+
+Upper East Side South to Upper East Side North was the highest-volume route.
+Short, high-frequency routes may be useful for evaluating recurring passenger
+movement and occupied-trip turnover.
+
+Actual operational efficiency cannot be determined without waiting-time,
+empty-travel, traffic, and operating-cost data.
+
+
 ---
 
 ## Conclusion
