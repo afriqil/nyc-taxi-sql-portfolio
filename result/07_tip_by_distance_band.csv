@@ -1,0 +1,7 @@
+distance_band,total_trips,positive_tip_trip_percentage,avg_tip_amount,median_tip_amount,tip_to_fare_percentage,avg_fare_amount,avg_total_amount
+01. Under 1 mile,4196008,96.39,1.78,1.76,32.17,5.52,10.82
+02. 1 to under 3 miles,11956806,97.14,2.4,2.36,25.87,9.28,15.26
+03. 3 to under 5 miles,2972889,96.52,3.52,3.65,22.33,15.75,22.91
+04. 5 to under 10 miles,1758036,94.85,5.24,5.16,21.54,24.34,34.48
+05. 10 to under 20 miles,1134765,92.81,9.13,9.46,20.35,44.88,61.71
+06. 20 miles or more,172020,87.18,11.28,12.12,17.24,65.45,85.66

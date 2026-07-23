@@ -1,0 +1,7 @@
+payment_type_code,payment_method,total_trips,trip_share_percentage,total_recorded_amount,avg_recorded_amount_per_trip,avg_trip_distance_miles,avg_trip_duration_minutes
+1,Credit Card,22190524,73.42,441315766.82,19.89,3.1,13.8
+2,Cash,6512639,21.55,106484076.9,16.35,3.02,13.52
+0,Flex Fare,1390277,4.6,44136620.87,31.75,6.25,24.4
+3,No Charge,89517,0.3,1549131.61,17.31,3.17,13.63
+4,Dispute,39145,0.13,699843.48,17.88,3.38,14.48
+5,Unknown,1,0.0,7.8,7.8,0.6,2.25
